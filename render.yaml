@@ -2,6 +2,7 @@ services:
   - type: web
     name: agentplace-store-api
     runtime: docker
+    plan: free
     healthCheckPath: /health
     envVars:
       - key: API_KEY
